@@ -1,0 +1,28 @@
+Scored Pt_10_FD10_1: 521 origins
+Scored Pt_10_FD10_2: 499 origins
+Scored Pt_10_FD10_4: 333 origins
+Scored Pt_18_FD18_2: 237 origins
+Scored Pt_18_FD18_3: 253 origins
+Scored Pt_18_FD18_4: 355 origins
+Scored Pt_18_FD18_5: 336 origins
+Scored Pt_20_FD20_2: 459 origins
+Scored Pt_20_FD20_3: 328 origins
+Scored Pt_20_FD20_4: 343 origins
+Scored Pt_20_FD20_5: 355 origins
+Scored Pt_20_FD20_6: 458 origins
+Scored Pt_22_FD22_3: 520 origins
+Scored Pt_31_FD31_1: 377 origins
+Scored Pt_31_FD31_2: 306 origins
+Scored Pt_32_FD32_1: 102 origins
+Scored Pt_33_FD33_1: 567 origins
+Scored Pt_33_FD33_2: 423 origins
+Scored Pt_33_FD33_4: 521 origins
+Scored Pt_33_FD33_5: 451 origins
+Scored Pt_33_FD33_6: 520 origins
+lambda=0.00 covered=83/91 alarms=302 unmatched=160 median_lead=1.2949999999999875 Brier=0.28809203279892304
+lambda=0.25 covered=83/91 alarms=266 unmatched=127 median_lead=1.2449999999999974 Brier=0.267213154037526
+lambda=0.50 covered=83/91 alarms=235 unmatched=100 median_lead=1.164999999999992 Brier=0.25273286013894414
+lambda=0.75 covered=84/91 alarms=205 unmatched=72 median_lead=1.0249999999999844 Brier=0.24254621132951137
+lambda=1.00 covered=84/91 alarms=173 unmatched=54 median_lead=0.6850000000000023 Brier=0.23611862897843747
+lambda=1.25 covered=83/91 alarms=152 unmatched=41 median_lead=0.5449999999999875 Brier=0.23487370899178497
+lambda=1.50 covered=82/91 alarms=140 unmatched=36 median_lead=0.4299999999999926 Brier=0.23877308684103843

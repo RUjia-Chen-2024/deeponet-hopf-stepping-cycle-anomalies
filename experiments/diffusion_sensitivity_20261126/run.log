@@ -1,0 +1,29 @@
+2026-11-26T15:22:32+08:00 PILOT Pt_31_FD31_1
+Pt_31_FD31_1 complete: 377 origins, elapsed=41.42s
+INFERENCE COMPLETE: 1 records
+2026-11-26T15:23:16+08:00 FULL_REPLAY 21 records, 7 multipliers
+Pt_18_FD18_2 complete: 237 origins, elapsed=27.34s
+Pt_18_FD18_3 complete: 253 origins, elapsed=28.94s
+Pt_20_FD20_3 complete: 328 origins, elapsed=38.57s
+Pt_18_FD18_5 complete: 336 origins, elapsed=38.81s
+Pt_20_FD20_4 complete: 343 origins, elapsed=38.89s
+Pt_10_FD10_4 complete: 333 origins, elapsed=39.33s
+Pt_32_FD32_1 complete: 102 origins, elapsed=12.18s
+Pt_18_FD18_4 complete: 355 origins, elapsed=40.40s
+Pt_20_FD20_5 complete: 355 origins, elapsed=41.03s
+Pt_20_FD20_6 complete: 458 origins, elapsed=51.06s
+Pt_20_FD20_2 complete: 459 origins, elapsed=52.26s
+Pt_10_FD10_2 complete: 499 origins, elapsed=58.38s
+Pt_31_FD31_1 verified existing completed replay
+Pt_10_FD10_1 complete: 521 origins, elapsed=59.90s
+Pt_31_FD31_2 complete: 306 origins, elapsed=34.99s
+Pt_33_FD33_2 complete: 423 origins, elapsed=46.76s
+Pt_33_FD33_1 complete: 567 origins, elapsed=63.74s
+Pt_33_FD33_6 complete: 520 origins, elapsed=58.54s
+Pt_33_FD33_4 complete: 521 origins, elapsed=58.79s
+Pt_33_FD33_5 complete: 451 origins, elapsed=50.43s
+Pt_22_FD22_3 complete: 520 origins, elapsed=58.14s
+INFERENCE COMPLETE: 21 records
+2026-11-26T15:25:18+08:00 INFERENCE_COMPLETE
+Verified all 21 original checkpoints; before/after identical
+2026-11-26T15:25:18+08:00 CHECKPOINTS_UNCHANGED

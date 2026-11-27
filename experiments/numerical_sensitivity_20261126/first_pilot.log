@@ -1,0 +1,31 @@
+2026-11-26T16:44:20+08:00 AUDITING CHECKPOINTS
+Verified all 21 original checkpoints
+2026-11-26T16:44:20+08:00 PILOT Pt_31_FD31_1
+Traceback (most recent call last):
+  File "/home/student2/.conda/ode_result/numerical_sensitivity_20261126/hope_numerical_sensitivity.py", line 258, in <module>
+    main()
+  File "/home/student2/.conda/ode_result/numerical_sensitivity_20261126/hope_numerical_sensitivity.py", line 243, in main
+    run_group(archive, diffusion, out, manifest, hashes, code_hashes)
+  File "/home/student2/.conda/ode_result/numerical_sensitivity_20261126/hope_numerical_sensitivity.py", line 208, in run_group
+    run_record(archive, diffusion, out, row, hashes, code_hashes)
+  File "/home/student2/.conda/ode_result/numerical_sensitivity_20261126/hope_numerical_sensitivity.py", line 178, in run_record
+    np.testing.assert_array_equal(results[0][:, :BASE_PATHS], old_first)
+  File "/home/student2/anaconda3/envs/DeepONetGPU/lib/python3.9/site-packages/numpy/testing/_private/utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "/home/student2/anaconda3/envs/DeepONetGPU/lib/python3.9/contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "/home/student2/anaconda3/envs/DeepONetGPU/lib/python3.9/site-packages/numpy/testing/_private/utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 4408 / 48256 (9.13%)
+Max absolute difference: 7.01660952e-14
+Max relative difference: 1.40472663e-14
+ x: array([[  inf,   inf,   inf, ...,   inf, 3.965,   inf],
+       [  inf,   inf,   inf, ...,   inf,   inf,   inf],
+       [  inf,   inf,   inf, ...,   inf,   inf,   inf],...
+ y: array([[  inf,   inf,   inf, ...,   inf, 3.965,   inf],
+       [  inf,   inf,   inf, ...,   inf,   inf,   inf],
+       [  inf,   inf,   inf, ...,   inf,   inf,   inf],...
+2026-11-26T16:45:15+08:00 FAILED (exit 1)

@@ -1,0 +1,29 @@
+{
+  "source_sha256": {
+    "summary_2s.csv": "687f71ae60e243a3504df0998a26161cb2ea511add27a1e3a42671fe9be8c7f8",
+    "paired_counts_by_record.csv": "c8f691c81535612466c2c44ca26c8d3ca1d3ffe7068934e749f4ea44b68db584"
+  },
+  "multipliers": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5
+  ],
+  "event_horizon_s": 2,
+  "no_threshold_or_multiplier_selection": true,
+  "mean_risk_change_identity_verified": true,
+  "brier_decomposition_verified": true,
+  "paired_counts_verified": true,
+  "note": "Plots display fixed-model sensitivity; lines connect evaluated diffusion multipliers.",
+  "outputs": [
+    "diffusion_sensitivity_2s.pdf",
+    "diffusion_sensitivity_2s.png",
+    "diffusion_sensitivity_2s.svg",
+    "diffusion_risk_mechanism_2s.pdf",
+    "diffusion_risk_mechanism_2s.png",
+    "diffusion_risk_mechanism_2s.svg"
+  ]
+}

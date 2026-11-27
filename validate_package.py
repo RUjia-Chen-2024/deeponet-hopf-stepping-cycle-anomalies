@@ -1,5 +1,6 @@
 from pathlib import Path
 import csv, json, math
+from hashlib import sha256
 
 ROOT = Path(__file__).resolve().parent
 protocol = json.loads((ROOT/'protocol'/'canonical_protocol.json').read_text(encoding='utf-8'))
@@ -40,4 +41,33 @@ assert math.isclose(float(decoder_summary['condition_number_raw_A']['max']), 434
 streams = json.loads((ROOT/'protocol'/'experiment_streams.json').read_text(encoding='utf-8'))
 assert streams['legacy_excluded']['seed'] == 20261027
 assert streams['primary_evaluation']['seed'] == streams['component_replay']['seed'] == 2026
-print('PASS: canonical protocol, seed-2026 result streams, noise contrast, component baseline, sigma-freeze distinction, and all-21 decoder audit verified.')
+
+models = json.loads((ROOT/'main_text'/'MODEL_INDEX.json').read_text(encoding='utf-8'))
+primary_checkpoints = {row['record']: row['sha256'] for row in models if row['family'] == 'full'}
+for experiment in ('diffusion_sensitivity_20261126', 'numerical_sensitivity_20261126'):
+    folder = ROOT/'experiments'/experiment
+    inventory = json.loads((folder/'SOURCE_MANIFEST.json').read_text(encoding='utf-8'))
+    for item in inventory['included']:
+        path = folder/item['published_path']
+        assert path.stat().st_size == item['bytes'], path
+        assert sha256(path.read_bytes()).hexdigest() == item['sha256'], path
+    before = json.loads((folder/'checkpoints_before.json').read_text(encoding='utf-8'))
+    after = json.loads((folder/'checkpoints_after.json').read_text(encoding='utf-8'))
+    assert before == after
+    summaries = rows(folder/'summary_2s.csv')
+    key = 'lambda' if experiment.startswith('diffusion') else 'config'
+    reference = next(row for row in summaries if row[key] == ('1.0' if key == 'lambda' else 'step_001_m128'))
+    assert (int(reference['origins']), int(reference['scored_origins']), int(reference['reference_events'])) == (8264, 8171, 91)
+    assert (int(reference['covered']), int(reference['alarms']), int(reference['unmatched'])) == (84, 173, 54)
+    assert math.isclose(float(reference['brier']), .23611862897843747, abs_tol=1e-12)
+    record_dirs = sorted((folder/'records').iterdir())
+    assert {path.name for path in record_dirs} == set(primary_checkpoints)
+    for record in record_dirs:
+        completion = json.loads((record/'COMPLETE.json').read_text(encoding='utf-8'))
+        assert completion['provenance']['checkpoint_sha256'] == primary_checkpoints[record.name]
+    assert streams[experiment]['full_model_h2_reference']['alarms'] == 173
+
+numerical = json.loads((ROOT/'experiments'/'numerical_sensitivity_20261126'/'baseline_audit.json').read_text(encoding='utf-8'))
+assert numerical['all_record_baseline_path_offsets_exact'] is True
+assert numerical['all_archived_origin_times_exact'] is True
+print('PASS: canonical streams, primary and component metrics, decoder audit, sensitivity source inventories, unchanged checkpoints and shared CPU reference verified.')

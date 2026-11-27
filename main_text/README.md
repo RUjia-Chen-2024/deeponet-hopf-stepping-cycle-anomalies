@@ -106,6 +106,14 @@ Risk must be strictly above 0.80 twice; the second time is the alarm time.
 
 ## Training and archived batch replay
 
+The additional completed diffusion-amplitude and numerical-setting replays are in
+[`experiments/`](../experiments/README.md). Their executed code, per-record event
+arrays, origin/alarm/event CSVs and uncertainty tables accompany the results.
+Both analyses use fixed full-model checkpoints and the same CPU reference with
+173 alarms. The original primary GPU and component-replay streams retain their
+respective results. See the experiment READMEs for input requirements and replay
+commands.
+
 The exact archived engines are retained under `code/`. Their historical defaults
 include settings not used by this article, so use the explicit commands in
 [`TRAINING_AND_REPLAY.md`](TRAINING_AND_REPLAY.md). `SOURCE_PROVENANCE.json` records

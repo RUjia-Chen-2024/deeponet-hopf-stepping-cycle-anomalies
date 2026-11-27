@@ -3,3 +3,6 @@
 *.png binary
 *.npz binary
 *.pt binary
+
+# Preserve executed sensitivity snapshots and their recorded byte hashes.
+experiments/** -text

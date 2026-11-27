@@ -1,5 +1,21 @@
 # Stochastic Hopf early-warning experiments — seed 2026
 
+## Additional sensitivity experiments (2026-11-27)
+
+The completed [diffusion-amplitude](experiments/diffusion_sensitivity_20261126/README.md)
+and [numerical-setting](experiments/numerical_sensitivity_20261126/README.md)
+experiments are published under [experiments/](experiments/README.md). They include
+the executed scripts, all 21 per-record first-event NPZs for each experiment,
+per-origin risks, alarms, event matches, aggregate and paired bootstrap tables,
+figures, logs and source audits. The original 21 full-model checkpoints remain
+fixed throughout these CPU experiments.
+
+Both experiments use the same CPU reference with 84/91 events covered and 173
+alarms. This reference is separate from the archived primary GPU result with
+160 alarms. The sensitivity READMEs document the complete input archive and
+reader-supplied CLI paths for new runs. Source inventories list every copied
+file and every excluded planning or process-management artifact.
+
 ## 正文模型入口 / Main-text models (2026-11-16)
 
 按照作者提供的第 39 版 PDF 正文，模型集中在 **[main_text/](main_text/README.md)**。

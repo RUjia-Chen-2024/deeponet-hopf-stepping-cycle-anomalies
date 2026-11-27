@@ -100,3 +100,27 @@ batch shape, sample order and RNG state. The original primary GPU run used
 PyTorch 2.6.0+cu124 and batches of 32. The ablation replay used batches of 16.
 The continuous CPU and paired alignment runs are separate experiments. A new
 single-time CPU simulation should not be labelled as the saved primary result.
+
+## Diffusion and numerical sensitivity (26 November 2026)
+
+The completed inference-only experiments are published under
+[`experiments/`](../experiments/README.md), including the executed scripts and
+per-record first-event arrays. They reuse `models/full/` without retraining.
+The diffusion experiment uses shared Brownian increments over seven amplitude
+multipliers. The numerical experiment uses Brownian-bridge refinement at 10/5/2.5
+ms and nested ensembles with 64/128/256/512 paths, keeping peak detection at 100 Hz.
+
+These comparisons share the CPU reference with 173 alarms. The archived primary
+GPU stream retains its 160-alarm result. Each experiment README gives explicit
+commands with `--archive`, `--out` and, for numerical replay, `--diffusion`.
+`--archive` is the complete unified archive with `source_hashes.json`,
+`frozen_solver.py`, `multihorizon_events.py`, `source_snapshot/` and
+`reference_snapshot/`. In addition to `model.pt`, each source record needs the
+saved `network_inputs.npz`, peak calibration, metrics and reference events.
+
+The numerical `--diffusion` directory must contain the prior experiment's
+`hope_diffusion_sweep.py`, `analyze_results.py`, record NPZs, completion manifests
+and summary CSVs. The published `experiments/diffusion_sensitivity_20261126/`
+directory provides this layout directly. Regenerating plots from copied published
+tables requires no model inference or raw reference records. Fresh inference and
+reference-based rescoring require the matching complete archive.

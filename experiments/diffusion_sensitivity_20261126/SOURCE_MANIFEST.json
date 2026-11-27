@@ -1,0 +1,491 @@
+{
+  "experiment": "diffusion_sensitivity_20261126",
+  "executed_date": "2026-11-26",
+  "imported_date": "2026-11-27",
+  "source": "Completed experiment directory verified against the execution host before publication.",
+  "byte_preservation": "All included archived files are byte-identical to the verified source. The original README is published as ARCHIVED_README.md. Publication README and this manifest are new.",
+  "included": [
+    {
+      "source_path": "alarms.csv",
+      "published_path": "alarms.csv",
+      "bytes": 417518,
+      "sha256": "ebfeb04d28ab9292b6c85ee8d59053059020c48f8c8e3e9173ce2e1b281263e8"
+    },
+    {
+      "source_path": "analysis.log",
+      "published_path": "analysis.log",
+      "bytes": 1442,
+      "sha256": "a3f04b49cc02b95b36107f8699ec3df7399874dea45e41c3ec401b6da63fad8f"
+    },
+    {
+      "source_path": "analyze_results.py",
+      "published_path": "analyze_results.py",
+      "bytes": 24053,
+      "sha256": "604ccc47f805cad1031b865e5d153b50b533ce86bf0be9e80a5f18a311a5380f"
+    },
+    {
+      "source_path": "audit_checkpoints.py",
+      "published_path": "audit_checkpoints.py",
+      "bytes": 1900,
+      "sha256": "1bb0ae05a2454d70a9ff07a770f7a65ed1ce045083cadad03d58f9a7cf787897"
+    },
+    {
+      "source_path": "baseline_audit.json",
+      "published_path": "baseline_audit.json",
+      "bytes": 8005,
+      "sha256": "f6bae7814064c66632458f7e9f9f0bab22de416e859aef536a8e98269994f920"
+    },
+    {
+      "source_path": "build_report.py",
+      "published_path": "build_report.py",
+      "bytes": 8463,
+      "sha256": "4fe40747aa8f6580e4624f977394e97a2ca396804174f0fdb513c6d94eb0b804"
+    },
+    {
+      "source_path": "checkpoints_after.json",
+      "published_path": "checkpoints_after.json",
+      "bytes": 5078,
+      "sha256": "2441c87d16d93087759a04b445484a4d65ab2905e09ae815ed726a9081e81672"
+    },
+    {
+      "source_path": "checkpoints_before.json",
+      "published_path": "checkpoints_before.json",
+      "bytes": 5078,
+      "sha256": "2441c87d16d93087759a04b445484a4d65ab2905e09ae815ed726a9081e81672"
+    },
+    {
+      "source_path": "diffusion_risk_mechanism_2s.pdf",
+      "published_path": "diffusion_risk_mechanism_2s.pdf",
+      "bytes": 24842,
+      "sha256": "67dd0db51a8226d68127e3c6bc1a138b037eb0390daa3b77325577e81b770fe9"
+    },
+    {
+      "source_path": "diffusion_risk_mechanism_2s.png",
+      "published_path": "diffusion_risk_mechanism_2s.png",
+      "bytes": 442253,
+      "sha256": "46c649094f8d3273869bf4b5875b32509adda0f42a5a370b531ae72a2e42f88f"
+    },
+    {
+      "source_path": "diffusion_risk_mechanism_2s.svg",
+      "published_path": "diffusion_risk_mechanism_2s.svg",
+      "bytes": 49886,
+      "sha256": "df870a058717fb6a23fa09140af3835929780e91f357fdd3922ae874dd58e9db"
+    },
+    {
+      "source_path": "diffusion_sensitivity_2s.pdf",
+      "published_path": "diffusion_sensitivity_2s.pdf",
+      "bytes": 25381,
+      "sha256": "ab4d0d7e945e5dcc1d6070c543a81f0816d9f78a15349a7f2c5cbecde9777050"
+    },
+    {
+      "source_path": "diffusion_sensitivity_2s.png",
+      "published_path": "diffusion_sensitivity_2s.png",
+      "bytes": 438965,
+      "sha256": "1a12351a4f6ed7d47a5da16e935fcd485e3f54a667122b56940ba91d6cb6e31e"
+    },
+    {
+      "source_path": "diffusion_sensitivity_2s.svg",
+      "published_path": "diffusion_sensitivity_2s.svg",
+      "bytes": 64050,
+      "sha256": "fe08d39d6f71f1319e22694e2b07d0f37011f4d3e0c64e97ccd2eed1bf1982d8"
+    },
+    {
+      "source_path": "events.csv",
+      "published_path": "events.csv",
+      "bytes": 195974,
+      "sha256": "3e7cc69304346bc04d1ce839d511acc36cf2ac85a45f405f7d000807d39e485e"
+    },
+    {
+      "source_path": "experiment_protocol.json",
+      "published_path": "experiment_protocol.json",
+      "bytes": 2043,
+      "sha256": "57166b652ef9a127eaed89b98ed80d4be6ae23c55cacd25096c9bd5d03f355b0"
+    },
+    {
+      "source_path": "hope_diffusion_sweep.py",
+      "published_path": "hope_diffusion_sweep.py",
+      "bytes": 17356,
+      "sha256": "17bf7edeabf7430eba1fdaf1c3737a85a05dd7c16d2c3998537de02897400484"
+    },
+    {
+      "source_path": "infer_manifest.json",
+      "published_path": "infer_manifest.json",
+      "bytes": 134543,
+      "sha256": "1d55806b8f7a20452169bb8577b428aa71486652bfb2daaac50b40c000984df7"
+    },
+    {
+      "source_path": "inference_protocol.json",
+      "published_path": "inference_protocol.json",
+      "bytes": 1462,
+      "sha256": "229ed18b006cddb4d5fb5e3b14a2a11aabd17e2406c124f49537bb35ef69d3c5"
+    },
+    {
+      "source_path": "metrics_by_record.csv",
+      "published_path": "metrics_by_record.csv",
+      "bytes": 360354,
+      "sha256": "a9f076bd586f7c6611a373c3d073f321c19f5472bbf6b940651135295e755784"
+    },
+    {
+      "source_path": "origins.csv",
+      "published_path": "origins.csv",
+      "bytes": 16134076,
+      "sha256": "a44a1d2b14351f3f1f25ff16fa80110aa1d6fddbbbecdf918f85873affc55914"
+    },
+    {
+      "source_path": "paired_counts_by_record.csv",
+      "published_path": "paired_counts_by_record.csv",
+      "bytes": 67736,
+      "sha256": "c8f691c81535612466c2c44ca26c8d3ca1d3ffe7068934e749f4ea44b68db584"
+    },
+    {
+      "source_path": "paired_participant_bootstrap_2s.csv",
+      "published_path": "paired_participant_bootstrap_2s.csv",
+      "bytes": 7212,
+      "sha256": "d2e9ef3f7ddd5bdcea961fa80e4335adb2f67abf540653fa179c46fb2075ce97"
+    },
+    {
+      "source_path": "plot_audit.json",
+      "published_path": "plot_audit.json",
+      "bytes": 845,
+      "sha256": "2f020d5379b01983b4d0cf8f513e0275888c9f8f9df610f4f226c6a871282de3"
+    },
+    {
+      "source_path": "plot_results.py",
+      "published_path": "plot_results.py",
+      "bytes": 10663,
+      "sha256": "cfab8a117c70d5fd5fcfdd27de18d1589f9e65a1aff6d95f45d61ee8ee95579a"
+    },
+    {
+      "source_path": "plotting.log",
+      "published_path": "plotting.log",
+      "bytes": 67,
+      "sha256": "4a7dbce464e550cdc16d9abb2c5ff607da552d60c6f7bb6847772774ef9017c0"
+    },
+    {
+      "source_path": "README.md",
+      "published_path": "ARCHIVED_README.md",
+      "bytes": 1612,
+      "sha256": "8eb4f70ab193db94fcb5c0f3544eeb12c3e493fd46abc3bcb16bd8b4faca8665"
+    },
+    {
+      "source_path": "records/Pt_10_FD10_1/COMPLETE.json",
+      "published_path": "records/Pt_10_FD10_1/COMPLETE.json",
+      "bytes": 6763,
+      "sha256": "1d8847ee750c4996866951daf266edc931b3fdae59c939ae5f7aba3a563e6b14"
+    },
+    {
+      "source_path": "records/Pt_10_FD10_1/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_10_FD10_1/first_onsets_and_risks.npz",
+      "bytes": 133872,
+      "sha256": "2b57f0f30b53829db86da7d461d700d65b0c6b69d3c7c8ecf94f5e8beea75ecd"
+    },
+    {
+      "source_path": "records/Pt_10_FD10_2/COMPLETE.json",
+      "published_path": "records/Pt_10_FD10_2/COMPLETE.json",
+      "bytes": 6531,
+      "sha256": "d19c1769a6cbf0b0a314e93282c6ae2f765661f531168f5338b2724a585c0b92"
+    },
+    {
+      "source_path": "records/Pt_10_FD10_2/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_10_FD10_2/first_onsets_and_risks.npz",
+      "bytes": 191475,
+      "sha256": "0ea8c5d7359a073c3e54dd81c57c811d89be9cf7c952e7a6a43bb66559d2b44a"
+    },
+    {
+      "source_path": "records/Pt_10_FD10_4/COMPLETE.json",
+      "published_path": "records/Pt_10_FD10_4/COMPLETE.json",
+      "bytes": 5372,
+      "sha256": "d5d595e7e1e8948fdd5f69ac9360488c32c94cd390162d193c29d4a3ed808db6"
+    },
+    {
+      "source_path": "records/Pt_10_FD10_4/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_10_FD10_4/first_onsets_and_risks.npz",
+      "bytes": 89091,
+      "sha256": "c99d12c905b7329ee4d193af9572a4b1cff42c5055228d1ec3cab6b8e3cebcac"
+    },
+    {
+      "source_path": "records/Pt_18_FD18_2/COMPLETE.json",
+      "published_path": "records/Pt_18_FD18_2/COMPLETE.json",
+      "bytes": 4676,
+      "sha256": "1d07ef6b394b54cef1461ccd266fcc23519adef783a0258a3bffaa52a5cbdf3c"
+    },
+    {
+      "source_path": "records/Pt_18_FD18_2/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_18_FD18_2/first_onsets_and_risks.npz",
+      "bytes": 132786,
+      "sha256": "7c5c3466a8c412b2e8392391f5ddd32a2eb5b54f22adc60dbc8fd4f67dc2d511"
+    },
+    {
+      "source_path": "records/Pt_18_FD18_3/COMPLETE.json",
+      "published_path": "records/Pt_18_FD18_3/COMPLETE.json",
+      "bytes": 4676,
+      "sha256": "43b14d3342e5d2e4b5099d4d60db8ab203833ae31623cfbf4423241060c274fd"
+    },
+    {
+      "source_path": "records/Pt_18_FD18_3/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_18_FD18_3/first_onsets_and_risks.npz",
+      "bytes": 121651,
+      "sha256": "b436a2a8bff64ab467c36147cac51d0c0d817b027ab01690c827b715bd7631f2"
+    },
+    {
+      "source_path": "records/Pt_18_FD18_4/COMPLETE.json",
+      "published_path": "records/Pt_18_FD18_4/COMPLETE.json",
+      "bytes": 5603,
+      "sha256": "8c38f687499df5887579406f54ecc0b038dadb50880388671cc5154eab5e5b15"
+    },
+    {
+      "source_path": "records/Pt_18_FD18_4/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_18_FD18_4/first_onsets_and_risks.npz",
+      "bytes": 211872,
+      "sha256": "60c1dd6fc58b557d163ad362d03767c3d9499dea848699701fe5a78f7f507871"
+    },
+    {
+      "source_path": "records/Pt_18_FD18_5/COMPLETE.json",
+      "published_path": "records/Pt_18_FD18_5/COMPLETE.json",
+      "bytes": 5372,
+      "sha256": "2f4b8178123573f29f05c9bcc616626cbd12518c0a753a50fa148c59fe2579d8"
+    },
+    {
+      "source_path": "records/Pt_18_FD18_5/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_18_FD18_5/first_onsets_and_risks.npz",
+      "bytes": 166474,
+      "sha256": "ea5a444edbfa834d7f2edafd0ae836c7861415c482f5a2c0c7708f6bbd03e3a2"
+    },
+    {
+      "source_path": "records/Pt_20_FD20_2/COMPLETE.json",
+      "published_path": "records/Pt_20_FD20_2/COMPLETE.json",
+      "bytes": 6300,
+      "sha256": "a15733f104912d5053daa0a698c7374738b5c6a167cead353bd80030192c4e9a"
+    },
+    {
+      "source_path": "records/Pt_20_FD20_2/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_20_FD20_2/first_onsets_and_risks.npz",
+      "bytes": 144517,
+      "sha256": "d93a889ea04a233314cccaae4c842ec986eeb16020df3a9c63927226ff678844"
+    },
+    {
+      "source_path": "records/Pt_20_FD20_3/COMPLETE.json",
+      "published_path": "records/Pt_20_FD20_3/COMPLETE.json",
+      "bytes": 5371,
+      "sha256": "bc23a6833ea6aaa7608fea5dc01b06cd2efaa7bafe0e109ddd2523cd3f59bb92"
+    },
+    {
+      "source_path": "records/Pt_20_FD20_3/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_20_FD20_3/first_onsets_and_risks.npz",
+      "bytes": 166203,
+      "sha256": "8ae12361910c1b0e2f8b6c4aea16394cf598037a4b5fbf0daaea61f28c6d988d"
+    },
+    {
+      "source_path": "records/Pt_20_FD20_4/COMPLETE.json",
+      "published_path": "records/Pt_20_FD20_4/COMPLETE.json",
+      "bytes": 5371,
+      "sha256": "5b3980c81fdf433168ab51f852e9e579ca7da3aefcfb71faf5bd117f8f79ebf1"
+    },
+    {
+      "source_path": "records/Pt_20_FD20_4/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_20_FD20_4/first_onsets_and_risks.npz",
+      "bytes": 112883,
+      "sha256": "0e84e94c33d82c82a70b219ef4e105d3c5672908e44738e7e54102bc0bd07085"
+    },
+    {
+      "source_path": "records/Pt_20_FD20_5/COMPLETE.json",
+      "published_path": "records/Pt_20_FD20_5/COMPLETE.json",
+      "bytes": 5603,
+      "sha256": "6d6b369d812a7df4b5c505250a77886d6b525cf4d5697d857354284ac5bc8fd9"
+    },
+    {
+      "source_path": "records/Pt_20_FD20_5/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_20_FD20_5/first_onsets_and_risks.npz",
+      "bytes": 170167,
+      "sha256": "ef3d847f69e9a5079c7b299bee269fbdd19545df8eb64062ff108a1e4754cce5"
+    },
+    {
+      "source_path": "records/Pt_20_FD20_6/COMPLETE.json",
+      "published_path": "records/Pt_20_FD20_6/COMPLETE.json",
+      "bytes": 6299,
+      "sha256": "5fd3c428845e768d25f364e1ba92b5912c74ca70478549b7f4b778b457ccefcc"
+    },
+    {
+      "source_path": "records/Pt_20_FD20_6/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_20_FD20_6/first_onsets_and_risks.npz",
+      "bytes": 247976,
+      "sha256": "83451bd9d2a20bbc7733509a41b140775ab6510a309ea71839028e2e98c011b1"
+    },
+    {
+      "source_path": "records/Pt_22_FD22_3/COMPLETE.json",
+      "published_path": "records/Pt_22_FD22_3/COMPLETE.json",
+      "bytes": 6763,
+      "sha256": "6dd961685607e9bddcc2436ac900ec99f93dbfddfba25e426f2156ac40032e89"
+    },
+    {
+      "source_path": "records/Pt_22_FD22_3/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_22_FD22_3/first_onsets_and_risks.npz",
+      "bytes": 274458,
+      "sha256": "545ba30e9839f370929aa5f8ee31469b35aa429ec0a2c288e254d6adb7d60bc0"
+    },
+    {
+      "source_path": "records/Pt_31_FD31_1/COMPLETE.json",
+      "published_path": "records/Pt_31_FD31_1/COMPLETE.json",
+      "bytes": 5603,
+      "sha256": "d81593e9abfefb1f67f6a0308c8b5424b151dea5544c3a5ce60dc9cf9c8e6b40"
+    },
+    {
+      "source_path": "records/Pt_31_FD31_1/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_31_FD31_1/first_onsets_and_risks.npz",
+      "bytes": 127620,
+      "sha256": "5ff66f87a9ba4ba0b9735d6976b5b4203fef3895384d739ab0aafd3d9953fe5e"
+    },
+    {
+      "source_path": "records/Pt_31_FD31_2/COMPLETE.json",
+      "published_path": "records/Pt_31_FD31_2/COMPLETE.json",
+      "bytes": 5139,
+      "sha256": "b1bf711268cb79613d74179f2873941e2c2ec5772191898ac54431ceac1927c7"
+    },
+    {
+      "source_path": "records/Pt_31_FD31_2/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_31_FD31_2/first_onsets_and_risks.npz",
+      "bytes": 120743,
+      "sha256": "0dc57135a9cdcfbeb83716a10bbb4276c37bd2c7d33e5a0520ba22bddfb11983"
+    },
+    {
+      "source_path": "records/Pt_32_FD32_1/COMPLETE.json",
+      "published_path": "records/Pt_32_FD32_1/COMPLETE.json",
+      "bytes": 3748,
+      "sha256": "ff7fc9264a7b655a0c6f653bf5a333dacf5cc67faf8f71461dc2e70ef93929f7"
+    },
+    {
+      "source_path": "records/Pt_32_FD32_1/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_32_FD32_1/first_onsets_and_risks.npz",
+      "bytes": 62657,
+      "sha256": "e721a12267751c65e52f2545a61642883acd52ebafa686185632d35ae9699733"
+    },
+    {
+      "source_path": "records/Pt_33_FD33_1/COMPLETE.json",
+      "published_path": "records/Pt_33_FD33_1/COMPLETE.json",
+      "bytes": 6996,
+      "sha256": "c86e6c370c2ac6c3ccbb1a8a00a4b8ce6bcf23592419739fd422ad147bb87322"
+    },
+    {
+      "source_path": "records/Pt_33_FD33_1/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_33_FD33_1/first_onsets_and_risks.npz",
+      "bytes": 196376,
+      "sha256": "c3eadd517af86942af96a356a8ce91e20ff73558b873f419a0df7fdf3741cf9d"
+    },
+    {
+      "source_path": "records/Pt_33_FD33_2/COMPLETE.json",
+      "published_path": "records/Pt_33_FD33_2/COMPLETE.json",
+      "bytes": 6066,
+      "sha256": "25e4e4479dc2d7dfb7a6ae76a9e396f4a3ccc9f263682a4cea155d8168886533"
+    },
+    {
+      "source_path": "records/Pt_33_FD33_2/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_33_FD33_2/first_onsets_and_risks.npz",
+      "bytes": 204177,
+      "sha256": "d4db8bdd74205f07db83d1829f588b1be1aef399841d26f80646ebd8c95f4d92"
+    },
+    {
+      "source_path": "records/Pt_33_FD33_4/COMPLETE.json",
+      "published_path": "records/Pt_33_FD33_4/COMPLETE.json",
+      "bytes": 6763,
+      "sha256": "87be03f6958eeffad13e80e361e356d3651e3b19238c8bfbd0eb213aa43e0205"
+    },
+    {
+      "source_path": "records/Pt_33_FD33_4/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_33_FD33_4/first_onsets_and_risks.npz",
+      "bytes": 180824,
+      "sha256": "439a8266fa4e372b124ece0e79ae25922b4d439466e505ac34de4fea7035270d"
+    },
+    {
+      "source_path": "records/Pt_33_FD33_5/COMPLETE.json",
+      "published_path": "records/Pt_33_FD33_5/COMPLETE.json",
+      "bytes": 6300,
+      "sha256": "39364fd515accab5d40bfb4b0bbb3f3db8e88670d132235c28efd48d1ce927f8"
+    },
+    {
+      "source_path": "records/Pt_33_FD33_5/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_33_FD33_5/first_onsets_and_risks.npz",
+      "bytes": 91738,
+      "sha256": "a62dfc7402b113545b06b81dc003df63a5c2438932fec95355d57be0b3893a68"
+    },
+    {
+      "source_path": "records/Pt_33_FD33_6/COMPLETE.json",
+      "published_path": "records/Pt_33_FD33_6/COMPLETE.json",
+      "bytes": 6763,
+      "sha256": "2a70f4891c9555e9aa81579792966d1d86300828299f49f5a76ae0a31df6f9ea"
+    },
+    {
+      "source_path": "records/Pt_33_FD33_6/first_onsets_and_risks.npz",
+      "published_path": "records/Pt_33_FD33_6/first_onsets_and_risks.npz",
+      "bytes": 220730,
+      "sha256": "5bcbf6a0990ec5b72f945423796fbd55ebf4a54ad843b71a8e113ca410d9ba31"
+    },
+    {
+      "source_path": "REPORT_中文.html",
+      "published_path": "REPORT_中文.html",
+      "bytes": 8983,
+      "sha256": "e3d7cdf8c7dc123fc553c46eef2839575f326a912c726a0050d7a81c681c3669"
+    },
+    {
+      "source_path": "run.log",
+      "published_path": "run.log",
+      "bytes": 1443,
+      "sha256": "910ebe02328a3cbadfda50db078687f3f7c8b1dfa8b02d1f08780ef9969d5617"
+    },
+    {
+      "source_path": "run_remote.sh",
+      "published_path": "run_remote.sh",
+      "bytes": 1061,
+      "sha256": "8aea21202414109cab57c1fa896fca9045b1b41ac69e6374305b9e490d8f614e"
+    },
+    {
+      "source_path": "run_status.txt",
+      "published_path": "run_status.txt",
+      "bytes": 48,
+      "sha256": "aca2af8dcccf5b0856f19feb69f82c895f2ab4c231ca8a334a20beb63d4e2c23"
+    },
+    {
+      "source_path": "summary_2s.csv",
+      "published_path": "summary_2s.csv",
+      "bytes": 6089,
+      "sha256": "687f71ae60e243a3504df0998a26161cb2ea511add27a1e3a42671fe9be8c7f8"
+    },
+    {
+      "source_path": "summary_all_horizons.csv",
+      "published_path": "summary_all_horizons.csv",
+      "bytes": 20442,
+      "sha256": "6441a2766c6587b1a29b2f616c340337ec8d00e7650920c56bbe4602e8414465"
+    }
+  ],
+  "omitted": [
+    {
+      "source_path": ".run.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "Host process bookkeeping, not a research result."
+    },
+    {
+      "source_path": "Diffusion_sensitivity_results_and_code_20261126.tar.gz",
+      "bytes": 5992772,
+      "sha256": "37d86599729413cbe0c2bb9b1e2f8f0cac7d62a7e8a864e094dbddecc308e7fe",
+      "reason": "Duplicate prebuilt archive of files published individually."
+    },
+    {
+      "source_path": "provided_loop.txt",
+      "bytes": 8246,
+      "sha256": "27a2f7c59901dae36a996bf361d008f0deb656be511d33a5ac3577935e7eef70",
+      "reason": "Internal planning text superseded by executed code and actual result protocols."
+    },
+    {
+      "source_path": "provided_protocol.txt",
+      "bytes": 10357,
+      "sha256": "2c915ce00264c8a36ab0d4556fe3438359d157d47265ab5ed9ff71fb84e922d0",
+      "reason": "Internal planning text superseded by executed code and actual result protocols."
+    },
+    {
+      "source_path": "run.pid",
+      "bytes": 8,
+      "sha256": "e67c8a6a9d117f8ee540aba84de3d84b1de44763c223569d94710360f63f6437",
+      "reason": "Host process bookkeeping, not a research result."
+    }
+  ]
+}

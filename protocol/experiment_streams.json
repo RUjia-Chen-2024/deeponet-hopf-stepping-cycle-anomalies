@@ -41,5 +41,71 @@
       "alarms": 166,
       "median_lead_seconds": 0.67
     }
+  },
+  "diffusion_sensitivity_20261126": {
+    "backend": "cpu",
+    "seed": 2026,
+    "batch_size": 32,
+    "paths": 128,
+    "checkpoint_family": "main_text/models/full",
+    "model_weights_retrained": false,
+    "thresholds_retuned": false,
+    "reference_normal_origins": 8264,
+    "two_second_scored_origins": 8171,
+    "multipliers": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1,
+      1.25,
+      1.5
+    ],
+    "paired_brownian": true,
+    "reference_multiplier": 1,
+    "full_model_h2_reference": {
+      "covered_events": 84,
+      "events": 91,
+      "alarms": 173,
+      "unmatched": 54,
+      "median_lead_seconds": 0.685,
+      "brier": 0.23611862897843747
+    },
+    "result_directory": "experiments/diffusion_sensitivity_20261126"
+  },
+  "numerical_sensitivity_20261126": {
+    "backend": "cpu",
+    "seed": 2026,
+    "batch_size": 32,
+    "checkpoint_family": "main_text/models/full",
+    "model_weights_retrained": false,
+    "thresholds_retuned": false,
+    "diffusion_multiplier": 1,
+    "reference_normal_origins": 8264,
+    "two_second_scored_origins": 8171,
+    "steps_seconds": [
+      0.01,
+      0.005,
+      0.0025
+    ],
+    "path_counts": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "coupling": "Brownian-bridge step refinement and nested prefixes of the same 512 paths",
+    "peak_detection_step_seconds": 0.01,
+    "reference_config": "step_001_m128",
+    "prior_diffusion_path_events_exact": true,
+    "full_model_h2_reference": {
+      "covered_events": 84,
+      "events": 91,
+      "alarms": 173,
+      "unmatched": 54,
+      "median_lead_seconds": 0.685,
+      "brier": 0.23611862897843747
+    },
+    "result_directory": "experiments/numerical_sensitivity_20261126"
   }
 }

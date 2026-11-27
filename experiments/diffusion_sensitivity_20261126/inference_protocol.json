@@ -1,0 +1,42 @@
+{
+  "archive": "/home/student2/.conda/ode_result/unified_seed2026_20261027",
+  "out": "/home/student2/.conda/ode_result/diffusion_sensitivity_20261126",
+  "seed": 2026,
+  "batch_size": 32,
+  "draws": 128,
+  "multipliers": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5
+  ],
+  "history_seconds": 1.13,
+  "simulation_s": 5.0,
+  "fine_dt_s": 0.01,
+  "update_dt_s": 0.05,
+  "horizon_s": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "threshold": 0.8,
+  "confirmation": 2,
+  "normal_only": true,
+  "training": false,
+  "paired_brownian": true,
+  "code_sha256": {
+    "hope_diffusion_sweep.py": "17bf7edeabf7430eba1fdaf1c3737a85a05dd7c16d2c3998537de02897400484",
+    "frozen_solver.py": "9b4f70995a16753b935af2eb390f6d66dda99951167073aa55602f623201dc5d",
+    "multihorizon_events.py": "5aaff7b25844657d8d8561b213c6ed6a6c8b5753725b377a601f940d25fc6e16",
+    "batch_parameter_hopf.py": "ea4f719c82468f9799d6d55e4593616d313f4c44f28d4c5f5bc0734909937f7d",
+    "cycle_label_protocol.py": "f73b3f85d6474504eae075a6bb98b1cf5dcf18ab11faf1e86a84abc8da960dd3",
+    "cycle_transition.py": "e8f1959a2c53335c9feb5a7048155f43b08137924b71129962cdb9932324848b",
+    "generalized_hopf_deeponet.py": "6c7fe85bf35ad0685b458958d37cee81d422c1b892b26fcd9ff4e6c02bd94acb",
+    "history_window.py": "21cb1c9baf404374c5cbfd7db22874403cf637ca82f0dc28adb36aaef916b9b6",
+    "normal_warning_protocol.py": "896b9aa0c906dc7368e6e1e9908682b5a665ccf2ed03f56d518adccc032e33e1"
+  }
+}

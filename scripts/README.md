@@ -1,5 +1,11 @@
 # Code entry points and required inputs
 
+Completed 2026-11-26 diffusion-amplitude and numerical-setting experiments are
+published with their executed source and full result tables under
+[`experiments/`](../experiments/README.md). Each directory has reader-specific
+commands and an inventory of the archived files. Their CPU reference is shared
+between these two experiments and is distinct from the primary GPU stream below.
+
 Run `python validate_package.py` and `python verify_checksums.py` from the repository root to check the saved protocol, headline tables and release files. These two checks need only Python's standard library.
 
 Install the simulation/reporting dependencies with `python -m pip install -r requirements.txt`. The requirements file lists dependencies and the recorded PyTorch version; it is not a full environment lock. Exact saved-stream replay additionally needs the recorded CUDA/device/numerical settings described in `protocol/canonical_protocol.json`.

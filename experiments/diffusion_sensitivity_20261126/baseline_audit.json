@@ -1,0 +1,226 @@
+{
+  "full_cohort": true,
+  "records": 21,
+  "participants": 7,
+  "inference_backend": "cpu",
+  "counts_match_manuscript": true,
+  "archive": "/home/student2/.conda/ode_result/unified_seed2026_20261027",
+  "seed": 2026,
+  "batch_size": 32,
+  "draws": 128,
+  "simulation_s": 5.0,
+  "history_s": 1.13,
+  "update_s": 0.05,
+  "alarm_threshold": 0.8,
+  "confirmation_count": 2,
+  "thresholds_retuned": false,
+  "weights_retrained": false,
+  "exact_saved_primary_metrics_not_claimed": true,
+  "note": "Compare all multipliers with lambda=1 from THIS replay. CPU/runtime/random stream differences may change archived endpoints.",
+  "archived_primary": {
+    "origins": 8264,
+    "reference_events": 91,
+    "scored_origins": 8171,
+    "positive_origins": 3315,
+    "covered": 84,
+    "alarms": 160,
+    "unmatched": 49,
+    "median_lead_s": 0.68,
+    "brier": 0.2367541535279112
+  },
+  "actual_lambda_1": {
+    "origins": 8264,
+    "reference_events": 91,
+    "scored_origins": 8171,
+    "positive_origins": 3315,
+    "covered": 84,
+    "alarms": 173,
+    "unmatched": 54,
+    "median_lead_s": 0.6850000000000023,
+    "brier": 0.23611862897843747
+  },
+  "archived_zero_noise": {
+    "covered": 83,
+    "alarms": 302,
+    "median_lead_s": 1.295,
+    "brier": 0.2881
+  },
+  "actual_zero_noise": {
+    "covered": 83,
+    "alarms": 302,
+    "median_lead_s": 1.2949999999999875,
+    "brier": 0.28809203279892304
+  },
+  "record_audits": [
+    {
+      "record": "Pt_10_FD10_1",
+      "onset_archive_sha256": "2b57f0f30b53829db86da7d461d700d65b0c6b69d3c7c8ecf94f5e8beea75ecd",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_10_FD10_2",
+      "onset_archive_sha256": "0ea8c5d7359a073c3e54dd81c57c811d89be9cf7c952e7a6a43bb66559d2b44a",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_10_FD10_4",
+      "onset_archive_sha256": "c99d12c905b7329ee4d193af9572a4b1cff42c5055228d1ec3cab6b8e3cebcac",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_18_FD18_2",
+      "onset_archive_sha256": "7c5c3466a8c412b2e8392391f5ddd32a2eb5b54f22adc60dbc8fd4f67dc2d511",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_18_FD18_3",
+      "onset_archive_sha256": "b436a2a8bff64ab467c36147cac51d0c0d817b027ab01690c827b715bd7631f2",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_18_FD18_4",
+      "onset_archive_sha256": "60c1dd6fc58b557d163ad362d03767c3d9499dea848699701fe5a78f7f507871",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_18_FD18_5",
+      "onset_archive_sha256": "ea5a444edbfa834d7f2edafd0ae836c7861415c482f5a2c0c7708f6bbd03e3a2",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_20_FD20_2",
+      "onset_archive_sha256": "d93a889ea04a233314cccaae4c842ec986eeb16020df3a9c63927226ff678844",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_20_FD20_3",
+      "onset_archive_sha256": "8ae12361910c1b0e2f8b6c4aea16394cf598037a4b5fbf0daaea61f28c6d988d",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_20_FD20_4",
+      "onset_archive_sha256": "0e84e94c33d82c82a70b219ef4e105d3c5672908e44738e7e54102bc0bd07085",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_20_FD20_5",
+      "onset_archive_sha256": "ef3d847f69e9a5079c7b299bee269fbdd19545df8eb64062ff108a1e4754cce5",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_20_FD20_6",
+      "onset_archive_sha256": "83451bd9d2a20bbc7733509a41b140775ab6510a309ea71839028e2e98c011b1",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_22_FD22_3",
+      "onset_archive_sha256": "545ba30e9839f370929aa5f8ee31469b35aa429ec0a2c288e254d6adb7d60bc0",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_31_FD31_1",
+      "onset_archive_sha256": "5ff66f87a9ba4ba0b9735d6976b5b4203fef3895384d739ab0aafd3d9953fe5e",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_31_FD31_2",
+      "onset_archive_sha256": "0dc57135a9cdcfbeb83716a10bbb4276c37bd2c7d33e5a0520ba22bddfb11983",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_32_FD32_1",
+      "onset_archive_sha256": "e721a12267751c65e52f2545a61642883acd52ebafa686185632d35ae9699733",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_33_FD33_1",
+      "onset_archive_sha256": "c3eadd517af86942af96a356a8ce91e20ff73558b873f419a0df7fdf3741cf9d",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_33_FD33_2",
+      "onset_archive_sha256": "d4db8bdd74205f07db83d1829f588b1be1aef399841d26f80646ebd8c95f4d92",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_33_FD33_4",
+      "onset_archive_sha256": "439a8266fa4e372b124ece0e79ae25922b4d439466e505ac34de4fea7035270d",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_33_FD33_5",
+      "onset_archive_sha256": "a62dfc7402b113545b06b81dc003df63a5c2438932fec95355d57be0b3893a68",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    },
+    {
+      "record": "Pt_33_FD33_6",
+      "onset_archive_sha256": "5bcbf6a0990ec5b72f945423796fbd55ebf4a54ad843b71a8e113ca410d9ba31",
+      "exact_archived_origin_times": true,
+      "normal_only": true,
+      "risk_from_first_onsets_exact": true,
+      "gain_loss_identity_exact": true
+    }
+  ],
+  "mechanism_denominator": "All normal prediction origins and paired paths, including incomplete reference-follow-up tails; Brier separately uses complete follow-up.",
+  "bootstrap": "5000 (or CLI selected) paired participant resamples; risks/checkpoints/thresholds held fixed; lambda minus lambda=1; lead differences conditional on events covered by both."
+}

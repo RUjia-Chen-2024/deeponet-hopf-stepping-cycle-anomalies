@@ -7,3 +7,15 @@ See `main_text/README.md` for the model-to-section map and single-time inference
 The reported result CSVs and their audits are included; the full 128-path decoded force arrays (approximately 4 GB) remain outside this compact GitHub package. The RNG state files, per-path first-onset arrays, run protocol, and file hashes are retained for audit.
 
 The existing decoder/limit-cycle audit includes the fitted 2×2 observation matrices and inverse-mapped 128-path ensemble-mean trajectories. Reproducing that historical audit still requires per-record `predictions.npz` files in its expected layout. Individual Monte Carlo paths are not included. No appendix-only results are added by the main-text model release.
+
+The 2026-11-27 sensitivity addition under `experiments/` publishes 42 per-record
+NPZs containing first-event times and risks, together with actual evaluation CSVs,
+bootstrap summaries, execution code, figures and provenance. These arrays support
+inspection of path-event outcomes without distributing the decoded force paths.
+They reuse the published original full-model weights. Rerunning inference or
+reconstructing reference-based scores requires the complete matching original
+archive, including raw reference records, cached network inputs, calibrations,
+reference events and source hashes. The two experiment READMEs describe the
+layout and CLI arguments. `SOURCE_MANIFEST.json` in each directory documents
+included and omitted execution artifacts; all included archived bytes are
+preserved.

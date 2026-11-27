@@ -1,0 +1,30 @@
+2026-11-26T16:45:54+08:00 AUDITING CHECKPOINTS
+Verified all 21 original checkpoints
+2026-11-26T16:45:54+08:00 PILOT Pt_31_FD31_1
+Pt_31_FD31_1: 377 origins, original offsets exact, 51.8 s
+Completed requested replay for 1 records.
+2026-11-26T16:46:48+08:00 FULL REPLAY
+Pt_18_FD18_2: 237 origins, original offsets exact, 35.5 s
+Pt_18_FD18_3: 253 origins, original offsets exact, 36.6 s
+Pt_10_FD10_4: 333 origins, original offsets exact, 48.9 s
+Pt_20_FD20_3: 328 origins, original offsets exact, 49.2 s
+Pt_18_FD18_5: 336 origins, original offsets exact, 49.6 s
+Pt_32_FD32_1: 102 origins, original offsets exact, 15.0 s
+Pt_20_FD20_4: 343 origins, original offsets exact, 51.1 s
+Pt_20_FD20_5: 355 origins, original offsets exact, 51.6 s
+Pt_18_FD18_4: 355 origins, original offsets exact, 52.9 s
+Pt_20_FD20_6: 458 origins, original offsets exact, 65.7 s
+Pt_20_FD20_2: 459 origins, original offsets exact, 65.9 s
+Pt_10_FD10_2: 499 origins, original offsets exact, 72.6 s
+Pt_31_FD31_1: verified completed replay
+Pt_10_FD10_1: 521 origins, original offsets exact, 74.7 s
+Pt_31_FD31_2: 306 origins, original offsets exact, 42.7 s
+Pt_33_FD33_2: 423 origins, original offsets exact, 58.6 s
+Pt_33_FD33_1: 567 origins, original offsets exact, 78.7 s
+Pt_33_FD33_6: 520 origins, original offsets exact, 71.1 s
+Pt_33_FD33_4: 521 origins, original offsets exact, 71.6 s
+Pt_33_FD33_5: 451 origins, original offsets exact, 62.0 s
+Pt_22_FD22_3: 520 origins, original offsets exact, 71.9 s
+Completed requested replay for 21 records.
+Verified all 21 original checkpoints; before/after identical
+2026-11-26T16:49:19+08:00 REPLAYS COMPLETE

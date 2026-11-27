@@ -1,0 +1,27 @@
+Scored Pt_10_FD10_1: 521 origins
+Scored Pt_10_FD10_2: 499 origins
+Scored Pt_10_FD10_4: 333 origins
+Scored Pt_18_FD18_2: 237 origins
+Scored Pt_18_FD18_3: 253 origins
+Scored Pt_18_FD18_4: 355 origins
+Scored Pt_18_FD18_5: 336 origins
+Scored Pt_20_FD20_2: 459 origins
+Scored Pt_20_FD20_3: 328 origins
+Scored Pt_20_FD20_4: 343 origins
+Scored Pt_20_FD20_5: 355 origins
+Scored Pt_20_FD20_6: 458 origins
+Scored Pt_22_FD22_3: 520 origins
+Scored Pt_31_FD31_1: 377 origins
+Scored Pt_31_FD31_2: 306 origins
+Scored Pt_32_FD32_1: 102 origins
+Scored Pt_33_FD33_1: 567 origins
+Scored Pt_33_FD33_2: 423 origins
+Scored Pt_33_FD33_4: 521 origins
+Scored Pt_33_FD33_5: 451 origins
+Scored Pt_33_FD33_6: 520 origins
+step_001_m64: coverage=84/91 alarms=170 unmatched=50 Brier=0.236699
+step_001_m128: coverage=84/91 alarms=173 unmatched=54 Brier=0.236119
+step_001_m256: coverage=83/91 alarms=168 unmatched=53 Brier=0.235861
+step_001_m512: coverage=83/91 alarms=163 unmatched=52 Brier=0.236169
+step_0005_m128: coverage=84/91 alarms=174 unmatched=55 Brier=0.234860
+step_00025_m128: coverage=84/91 alarms=176 unmatched=52 Brier=0.234127

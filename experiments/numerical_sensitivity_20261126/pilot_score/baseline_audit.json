@@ -1,0 +1,182 @@
+{
+  "full_cohort": false,
+  "records": 1,
+  "participants": 1,
+  "backend": "cpu",
+  "seed": 2026,
+  "batch_size": 32,
+  "diffusion_multiplier": 1.0,
+  "horizon_s": 2.0,
+  "simulation_s": 5.0,
+  "original_peak_grid_s": 0.01,
+  "original_coefficient_grid_s": 0.05,
+  "alarm_threshold": 0.8,
+  "confirmation_count": 2,
+  "model_weights_retrained": false,
+  "thresholds_retuned": false,
+  "reference_config": "step_001_m128",
+  "previous_diffusion_archive": "/home/student2/.conda/ode_result/diffusion_sensitivity_20261126",
+  "all_record_baseline_path_offsets_exact": true,
+  "all_archived_origin_times_exact": true,
+  "original_solver_batches_exact": 2,
+  "max_bridge_residual": 5.960464477539063e-08,
+  "metrics_by_horizon": [
+    {
+      "horizon_s": 1.0,
+      "prior_diffusion_cpu_lambda_1": {
+        "origins": 8264.0,
+        "reference_events": 91.0,
+        "covered": 81.0,
+        "alarms": 155.0,
+        "matched": 94.0,
+        "unmatched": 61.0,
+        "tail_censored": 0.0,
+        "median_lead_s": 0.5049999999999812,
+        "brier": 0.11555118852661221,
+        "scored_origins": 8234.0,
+        "positive_origins": 1775.0
+      },
+      "actual_001_m128": {
+        "origins": 377,
+        "reference_events": 2,
+        "covered": 2,
+        "alarms": 4,
+        "matched": 2,
+        "unmatched": 2,
+        "tail_censored": 0,
+        "median_lead_s": 0.6099999999999923,
+        "brier": 0.02647225863105106,
+        "scored_origins": 377,
+        "positive_origins": 40
+      },
+      "identical_to_prior_full_cohort": false
+    },
+    {
+      "horizon_s": 2.0,
+      "prior_diffusion_cpu_lambda_1": {
+        "origins": 8264.0,
+        "reference_events": 91.0,
+        "covered": 84.0,
+        "alarms": 173.0,
+        "matched": 117.0,
+        "unmatched": 54.0,
+        "tail_censored": 2.0,
+        "median_lead_s": 0.6850000000000023,
+        "brier": 0.23611862897843747,
+        "scored_origins": 8171.0,
+        "positive_origins": 3315.0
+      },
+      "actual_001_m128": {
+        "origins": 377,
+        "reference_events": 2,
+        "covered": 2,
+        "alarms": 5,
+        "matched": 3,
+        "unmatched": 2,
+        "tail_censored": 0,
+        "median_lead_s": 0.9599999999999937,
+        "brier": 0.1059405177594496,
+        "scored_origins": 377,
+        "positive_origins": 80
+      },
+      "identical_to_prior_full_cohort": false
+    },
+    {
+      "horizon_s": 3.0,
+      "prior_diffusion_cpu_lambda_1": {
+        "origins": 8264.0,
+        "reference_events": 91.0,
+        "covered": 84.0,
+        "alarms": 184.0,
+        "matched": 133.0,
+        "unmatched": 48.0,
+        "tail_censored": 3.0,
+        "median_lead_s": 0.9199999999999982,
+        "brier": 0.30012223037500774,
+        "scored_origins": 8084.0,
+        "positive_origins": 4275.0
+      },
+      "actual_001_m128": {
+        "origins": 377,
+        "reference_events": 2,
+        "covered": 2,
+        "alarms": 5,
+        "matched": 3,
+        "unmatched": 2,
+        "tail_censored": 0,
+        "median_lead_s": 0.9849999999999923,
+        "brier": 0.1889928519251492,
+        "scored_origins": 377,
+        "positive_origins": 120
+      },
+      "identical_to_prior_full_cohort": false
+    },
+    {
+      "horizon_s": 5.0,
+      "prior_diffusion_cpu_lambda_1": {
+        "origins": 8264.0,
+        "reference_events": 91.0,
+        "covered": 84.0,
+        "alarms": 194.0,
+        "matched": 156.0,
+        "unmatched": 34.0,
+        "tail_censored": 4.0,
+        "median_lead_s": 1.1699999999999946,
+        "brier": 0.3233804542925105,
+        "scored_origins": 7876.0,
+        "positive_origins": 5172.0
+      },
+      "actual_001_m128": {
+        "origins": 377,
+        "reference_events": 2,
+        "covered": 2,
+        "alarms": 5,
+        "matched": 4,
+        "unmatched": 1,
+        "tail_censored": 0,
+        "median_lead_s": 2.2099999999999866,
+        "brier": 0.31061163378647216,
+        "scored_origins": 377,
+        "positive_origins": 200
+      },
+      "identical_to_prior_full_cohort": false
+    }
+  ],
+  "record_audits": [
+    {
+      "record": "Pt_31_FD31_1",
+      "checkpoint_sha256": "8ffcd2ea11d02ff8ebe4d62c6baad14d02cd680d88de8779418282d4eb1ac5f4",
+      "result_sha256": "85cd72c39e969f54d6f967a2cd7298d1e3e14bae87f58526ba4c3b61958f0fa4",
+      "prior_diffusion_result_sha256": "5ff66f87a9ba4ba0b9735d6976b5b4203fef3895384d739ab0aafd3d9953fe5e",
+      "archived_origins_exact": true,
+      "prior_lambda_1_path_offsets_exact": true,
+      "original_solver_batches_exact": 2,
+      "max_bridge_residual": 5.960464477539063e-08,
+      "wall_s": 51.81658975034952,
+      "timing_s": {
+        "force_error_comparison": 2.1763857528567314,
+        "original_solver_regression": 0.44535257294774055,
+        "solver_solver_total_s": 19.97358575090766,
+        "solver_encode_s": 0.009860057383775711,
+        "solver_coarse_original128_s": 1.7359180003404617,
+        "solver_coarse_extra384_s": 3.9022769294679165,
+        "solver_fine_paired_s": 10.664607003331184,
+        "solver_decode_s": 3.5833891816437244,
+        "peak_events_first_01": 19.719311617314816,
+        "peak_events_first_005": 4.585416696965694,
+        "peak_events_first_0025": 4.584388233721256,
+        "setup": 0.13044120743870735,
+        "save_npz": 0.0311737097799778
+      }
+    }
+  ],
+  "comparison_definitions": {
+    "step": "shared Brownian motion, reference at 0.0025 s",
+    "mc": "nested paths, reference is the same 512 paths",
+    "group_sd": "sample SD (ddof=1) across four disjoint groups of 128 at each origin",
+    "near_threshold": "0.75 <= risk_512 <= 0.85",
+    "probability_disagreement": "all comparable prediction origins",
+    "brier": "common complete-follow-up origins",
+    "bootstrap": "paired 7-participant percentile intervals conditional on saved simulated paths"
+  }
+}

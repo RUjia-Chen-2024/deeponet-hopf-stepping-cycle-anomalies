@@ -1,0 +1,37 @@
+{
+  "per_record": {
+    "Pt_31_FD31_1": {
+      "wall_s": 51.81658975034952,
+      "force_error_comparison": 2.1763857528567314,
+      "original_solver_regression": 0.44535257294774055,
+      "solver_solver_total_s": 19.97358575090766,
+      "solver_encode_s": 0.009860057383775711,
+      "solver_coarse_original128_s": 1.7359180003404617,
+      "solver_coarse_extra384_s": 3.9022769294679165,
+      "solver_fine_paired_s": 10.664607003331184,
+      "solver_decode_s": 3.5833891816437244,
+      "peak_events_first_01": 19.719311617314816,
+      "peak_events_first_005": 4.585416696965694,
+      "peak_events_first_0025": 4.584388233721256,
+      "setup": 0.13044120743870735,
+      "save_npz": 0.0311737097799778
+    }
+  },
+  "sum_record_wall_s": 51.81658975034952,
+  "sum_module_s": {
+    "force_error_comparison": 2.1763857528567314,
+    "original_solver_regression": 0.44535257294774055,
+    "peak_events_first_0025": 4.584388233721256,
+    "peak_events_first_005": 4.585416696965694,
+    "peak_events_first_01": 19.719311617314816,
+    "save_npz": 0.0311737097799778,
+    "setup": 0.13044120743870735,
+    "solver_coarse_extra384_s": 3.9022769294679165,
+    "solver_coarse_original128_s": 1.7359180003404617,
+    "solver_decode_s": 3.5833891816437244,
+    "solver_encode_s": 0.009860057383775711,
+    "solver_fine_paired_s": 10.664607003331184,
+    "solver_solver_total_s": 19.97358575090766
+  },
+  "notes": "Per-module sums are across workers, not elapsed time. Timings describe grouped calculations and do not estimate an isolated runtime at 64, 128, 256 or 512 paths."
+}
