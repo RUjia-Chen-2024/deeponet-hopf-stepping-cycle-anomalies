@@ -1,4 +1,12 @@
-# Stochastic Hopf early-warning experiments — seed 2026
+# Inverse modelling of stochastic Hopf dynamics for probabilistic early warning of stepping-cycle anomalies
+
+This repository accompanies Rujia Chen’s study of force-defined stepping-cycle anomalies. The model uses recent force measurements to infer a stochastic Hopf oscillator and estimates the probability of a new peak timeout from simulated force trajectories.
+
+**[Manuscript code and aggregate results (5 ms release)](https://github.com/RUjia-Chen-2024/deeponet-hopf-stepping-cycle-anomalies/tree/457b38714aee70cabf04d595546e54f02e06ae92)** · [Reproduce the tables](https://github.com/RUjia-Chen-2024/deeponet-hopf-stepping-cycle-anomalies/blob/457b38714aee70cabf04d595546e54f02e06ae92/tables/README.md) · [Reproduce the figures](https://github.com/RUjia-Chen-2024/deeponet-hopf-stepping-cycle-anomalies/blob/457b38714aee70cabf04d595546e54f02e06ae92/figures/FIGURES.md)
+
+## Earlier 10 ms experiments
+
+The files and run instructions below document the earlier seed-2026 protocol.
 
 ## Additional sensitivity experiments (2026-11-27)
 
