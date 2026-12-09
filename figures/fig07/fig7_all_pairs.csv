@@ -1,0 +1,6 @@
+outcome,both,stochastic_only,deterministic_only,neither,all_pairs
+neither_event,681905,206,168,572,682851
+deterministic_only,22914,1766,8,0,24688
+stochastic_only,23748,6,1898,0,25652
+both_event,209310,9499,9045,60523,288377
+all_outcomes,937877,11477,11119,61095,1021568

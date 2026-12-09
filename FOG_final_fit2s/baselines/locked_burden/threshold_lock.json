@@ -1,0 +1,50 @@
+[
+  {
+    "method": "DeepONet\u2013Hopf",
+    "target": 20,
+    "threshold": 0.953125,
+    "validation_alarms": 71,
+    "validation_minutes": 3.4833333333333334,
+    "validation_rate": 20.382775119617225
+  },
+  {
+    "method": "DeepONet\u2013Hopf",
+    "target": 15,
+    "threshold": 0.9921875,
+    "validation_alarms": 51,
+    "validation_minutes": 3.4833333333333334,
+    "validation_rate": 14.641148325358852
+  },
+  {
+    "method": "DeepONet\u2013Hopf",
+    "target": 25,
+    "threshold": 0.8984375,
+    "validation_alarms": 88,
+    "validation_minutes": 3.4833333333333334,
+    "validation_rate": 25.263157894736842
+  },
+  {
+    "method": "Inter-peak survival",
+    "target": 20,
+    "threshold": 0.4104669568658489,
+    "validation_alarms": 70,
+    "validation_minutes": 3.4833333333333334,
+    "validation_rate": 20.095693779904305
+  },
+  {
+    "method": "Inter-peak survival",
+    "target": 15,
+    "threshold": 0.6781609195402301,
+    "validation_alarms": 51,
+    "validation_minutes": 3.4833333333333334,
+    "validation_rate": 14.641148325358852
+  },
+  {
+    "method": "Inter-peak survival",
+    "target": 25,
+    "threshold": 0.3323232323232324,
+    "validation_alarms": 87,
+    "validation_minutes": 3.4833333333333334,
+    "validation_rate": 24.976076555023923
+  }
+]

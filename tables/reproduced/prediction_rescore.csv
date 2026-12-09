@@ -1,0 +1,15 @@
+method,covered,alarms,unmatched,median_lead_s,brier
+Full bistable model,84/90,189,64,0.880,0.2174
+Fixed amplitude,86/90,251,109,1.220,0.2654
+Deterministic phase,84/90,195,66,0.920,0.2207
+Fixed amplitude and deterministic phase,86/90,261,117,1.230,0.2742
+Monostable radial replacement,84/90,151,34,0.660,0.2262
+Zero process diffusion,84/90,326,176,1.325,0.2762
+Independent monostable Hopf,87/90,183,54,0.695,0.2343
+Inter-peak survival,79/90,97,11,0.325,0.2483
+Pure peak clock,32/90,93,61,1.370,NA
+Peak-age logistic,28/90,37,9,0.240,0.2596
+Fitting-set constant,3/90,3,0,1.625,0.3094
+Variance,3/90,5,2,1.155,0.2491
+Lag-one autocorrelation,3/90,6,0,1.585,0.3030
+Direct-risk MLP,18/90,41,14,1.600,0.2183

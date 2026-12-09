@@ -1,0 +1,7 @@
+method,covered,alarms,unmatched,median_lead_s,brier
+Full bistable model,84/90,189,64,0.880,0.2174
+Fixed amplitude,86/90,251,109,1.220,0.2654
+Deterministic phase,84/90,195,66,0.920,0.2207
+Fixed amplitude and deterministic phase,86/90,261,117,1.230,0.2742
+Monostable radial replacement,84/90,151,34,0.660,0.2262
+Zero process diffusion,84/90,326,176,1.325,0.2762

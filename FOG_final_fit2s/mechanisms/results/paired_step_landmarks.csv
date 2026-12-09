@@ -1,0 +1,25 @@
+step_ms,initial_status,landmark_s,estimate,lower_95,upper_95,participants,bootstrap_samples,weighting,support
+2.5,inside,0.25,0.1847838908143252,0.0954252040532056,0.25647818807682404,6,5000,equal participants; records equal within participant,own
+2.5,inside,0.5,0.23765906718676488,0.13157682382609695,0.3145381714158664,6,5000,equal participants; records equal within participant,own
+2.5,inside,1.0,0.22716826397938047,0.13174101303300353,0.29486675154170855,6,5000,equal participants; records equal within participant,own
+2.5,outside,0.25,0.12564245253255268,-0.05088603116020272,0.31898567654364907,5,5000,equal participants; records equal within participant,own
+2.5,outside,0.5,0.09036348149142559,0.01815214784485227,0.17589953342296902,7,5000,equal participants; records equal within participant,own
+2.5,outside,1.0,0.06337592836109206,0.02012018817773147,0.11001474450361397,7,5000,equal participants; records equal within participant,own
+5.0,inside,0.25,0.1792561994286163,0.09558629269659324,0.2512790124969868,6,5000,equal participants; records equal within participant,own
+5.0,inside,0.5,0.23905941543705014,0.13083931639486288,0.315795746030861,6,5000,equal participants; records equal within participant,own
+5.0,inside,1.0,0.22932481668667207,0.1326796244519504,0.2928891869280625,6,5000,equal participants; records equal within participant,own
+5.0,outside,0.25,0.13010911031388459,-0.05088603116020272,0.323452334324981,5,5000,equal participants; records equal within participant,own
+5.0,outside,0.5,0.08878164654387492,0.015304437648008068,0.17796741597259141,7,5000,equal participants; records equal within participant,own
+5.0,outside,1.0,0.06533304350839696,0.02097442965642792,0.11223694009046974,7,5000,equal participants; records equal within participant,own
+2.5,inside,0.25,0.1847838908143252,0.0954252040532056,0.25647818807682404,6,5000,equal participants; records equal within participant,common
+2.5,inside,0.5,0.23765906718676488,0.13157682382609695,0.3145381714158664,6,5000,equal participants; records equal within participant,common
+2.5,inside,1.0,0.22716826397938047,0.13174101303300353,0.29486675154170855,6,5000,equal participants; records equal within participant,common
+2.5,outside,0.25,0.12564245253255268,-0.05088603116020272,0.31898567654364907,5,5000,equal participants; records equal within participant,common
+2.5,outside,0.5,0.09036348149142559,0.01815214784485227,0.17589953342296902,7,5000,equal participants; records equal within participant,common
+2.5,outside,1.0,0.06337592836109206,0.02012018817773147,0.11001474450361397,7,5000,equal participants; records equal within participant,common
+5.0,inside,0.25,0.1792561994286163,0.09558629269659324,0.2512790124969868,6,5000,equal participants; records equal within participant,common
+5.0,inside,0.5,0.23905941543705014,0.13083931639486288,0.315795746030861,6,5000,equal participants; records equal within participant,common
+5.0,inside,1.0,0.22932481668667207,0.1326796244519504,0.2928891869280625,6,5000,equal participants; records equal within participant,common
+5.0,outside,0.25,0.13010911031388459,-0.05088603116020272,0.323452334324981,5,5000,equal participants; records equal within participant,common
+5.0,outside,0.5,0.08904411373547598,0.015878273455673168,0.17822988316419244,7,5000,equal participants; records equal within participant,common
+5.0,outside,1.0,0.06533304350839696,0.02097442965642792,0.11223694009046974,7,5000,equal participants; records equal within participant,common

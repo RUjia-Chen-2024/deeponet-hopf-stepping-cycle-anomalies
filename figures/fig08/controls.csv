@@ -1,0 +1,7 @@
+model,brier,unmatched
+DeepONet–Hopf (bistable),0.217361372818086,64
+Fixed amplitude,0.2653540791169141,109
+Deterministic phase,0.2206539208216792,66
+Fixed amplitude and deterministic phase,0.2742139959432049,117
+Monostable radial replacement,0.2261994770042311,34
+Zero process diffusion,0.2762423935091277,176

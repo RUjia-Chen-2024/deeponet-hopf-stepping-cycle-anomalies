@@ -1,0 +1,17 @@
+step_ms,initial_status,metric,estimate,lower_95,upper_95,participants,bootstrap_samples,weighting,support
+2.5,inside,net_drop,0.27791051067403777,0.1655667311310974,0.3674265887965393,6,5000,equal participants; records equal within participant,own
+2.5,inside,sustained,0.2963412023516296,0.17937985223207545,0.4112687223681025,6,5000,equal participants; records equal within participant,own
+2.5,outside,net_drop,0.22178054902546893,0.10786819440344969,0.31862622874239926,6,5000,equal participants; records equal within participant,own
+2.5,outside,sustained,0.28059452785881933,0.14325739220634892,0.37119089766220464,6,5000,equal participants; records equal within participant,own
+5.0,inside,net_drop,0.27845039597311677,0.16578266341136003,0.36479488948266187,6,5000,equal participants; records equal within participant,own
+5.0,inside,sustained,0.3001574783918112,0.17975016461233154,0.4281526193370441,6,5000,equal participants; records equal within participant,own
+5.0,outside,net_drop,0.22124198882769308,0.10725041831525738,0.31880798973507907,6,5000,equal participants; records equal within participant,own
+5.0,outside,sustained,0.283939553217665,0.14552621495277332,0.3740260351752904,6,5000,equal participants; records equal within participant,own
+2.5,inside,net_drop,0.27791051067403777,0.1655667311310974,0.3674265887965393,6,5000,equal participants; records equal within participant,common
+2.5,inside,sustained,0.2963412023516296,0.17937985223207545,0.4112687223681025,6,5000,equal participants; records equal within participant,common
+2.5,outside,net_drop,0.22178054902546893,0.10786819440344969,0.31862622874239926,6,5000,equal participants; records equal within participant,common
+2.5,outside,sustained,0.28059452785881933,0.14325739220634892,0.37119089766220464,6,5000,equal participants; records equal within participant,common
+5.0,inside,net_drop,0.27845039597311677,0.16578266341136003,0.36479488948266187,6,5000,equal participants; records equal within participant,common
+5.0,inside,sustained,0.3001574783918112,0.17975016461233154,0.4281526193370441,6,5000,equal participants; records equal within participant,common
+5.0,outside,net_drop,0.22124198882769308,0.10725041831525738,0.31880798973507907,6,5000,equal participants; records equal within participant,common
+5.0,outside,sustained,0.283939553217665,0.14552621495277332,0.3740260351752904,6,5000,equal participants; records equal within participant,common

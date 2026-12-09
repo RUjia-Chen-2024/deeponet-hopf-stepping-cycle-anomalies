@@ -1,0 +1,21 @@
+{
+  "records": 21,
+  "participants": 7,
+  "normal_origins": 7981,
+  "paths_per_origin": 128,
+  "event_horizon_s": 2.0,
+  "primary_landmark_s": 0.5,
+  "secondary": [
+    0.25,
+    1.0
+  ],
+  "analysis": "two successive 100-ms decreases and total drop >= 0.05 on the preceding 200 ms",
+  "target": "first simulated new onset strictly after landmark and at or before 2 s",
+  "group_sizes": "primary >=1 path per exposure group; sensitivity >=5",
+  "comparison": "within origin risk in decay minus no decay; equal records within equal participants",
+  "contrast": "monostable minus bistable, same eligible origins, identical participant resamples",
+  "sensitivity": "relative total drop >=5% of radius at landmark minus 200 ms; shared surviving path numbers",
+  "unit": "probability fraction for all risk and interval fields",
+  "bootstrap": "5000 participant percentile bootstrap, seed 2026",
+  "script_sha256": "f86258cb14c8580dbb7d1d1ad8f2572051b24e6d18eb2e77709cba225105d74c"
+}

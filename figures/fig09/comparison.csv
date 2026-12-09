@@ -1,0 +1,6 @@
+model,covered,alarms,alarms_per_normal_minute,brier
+DeepONet–Hopf (bistable),84,189,28.41749154241323,0.217361372818086
+Independently trained monostable Hopf,87,183,27.51534895376519,0.234281334867342
+Inter-peak survival,79,97,14.584638516476632,0.2482987755629223
+Direct risk MLP,18,41,6.164641022428267,0.2182535760391698
+Constant 0.5,0,0,0.0,0.25

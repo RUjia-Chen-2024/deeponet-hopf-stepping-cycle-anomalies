@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the paper and this version of the analysis software."
+type: software
+title: "Inverse modelling of stochastic Hopf dynamics for probabilistic early warning of stepping-cycle anomalies"
+authors:
+  - family-names: Chen
+    given-names: Rujia
+version: 1.0.0
+date-released: 2026-12-09
+url: "https://github.com/RUjia-Chen-2024/tochastic-hopf-fog-early-warning-seed2026/tree/manuscript-5ms-code-v1.0.0"

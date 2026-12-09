@@ -1,0 +1,5 @@
+initial_status,metric,event_mean,non_event_mean,participants_observed,records,matched_origins,paired_difference,difference_lower_95,difference_upper_95,participants,bootstrap_samples,weighting,units
+inside,net_drop,0.1672435907575546,-0.1268304204044178,6,20,3463,0.2940740111619725,0.2152717744448133,0.3532123082100966,6,5000,equal participants; records equal within participant,latent radius
+inside,sustained,85.35095143836455,56.15428580913133,6,20,3463,29.1966656292332,20.71826842481239,37.29730697178823,6,5000,equal participants; records equal within participant,% (difference in pp)
+outside,net_drop,0.4465256737047222,0.2239433859065319,7,20,2444,0.2225822877981902,0.1280170538496653,0.310412124591103,7,5000,equal participants; records equal within participant,latent radius
+outside,sustained,53.37013010263345,23.89991252116605,7,20,2444,29.470217581467388,15.32931778162644,40.97587908616412,7,5000,equal participants; records equal within participant,% (difference in pp)

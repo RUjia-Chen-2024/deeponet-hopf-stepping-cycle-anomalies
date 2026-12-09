@@ -1,0 +1,6 @@
+# The archived model and input manifests verify exact byte content on every OS.
+* -text
+*.pt binary
+*.npz binary
+*.png binary
+*.pdf binary

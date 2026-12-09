@@ -1,0 +1,10 @@
+component,configuration
+Record windows,65% development and 35% test. Validation uses the last 20% of development. The earlier record screen required an onset at least 1.7 s before the fitting endpoint and an onset in the test interval starting 1 s after the development split. Current test evaluation begins at the first test block endpoint.
+History and architecture,"114 samples per channel over 1.13 s, including endpoints. 23 blocks (four samples in the oldest). Encoder 128–64, tanh. Linear branch with 32 bases for each of three coefficients. Trunk 1–32–96 with tanh. Affine initial-state head followed by componentwise 1.5 tanh."
+Coefficient bounds,"beta in (-0.98, -0.02), frequency in (0.1, 3.0) Hz, diffusion amplitude in (0.01, 0.40)."
+Loss weights,"Trajectory 1, reconstruction 0.5, smoothness 0.01, event 0.2."
+Solver and grids,"Symmetric split at 5 ms. Force output at 100 Hz over 5 s, 100 coefficient blocks. Coefficients and test origins every 50 ms, fitting and validation origins every 100 ms. Compare decoded endpoints with observed five-sample means."
+Draws and optimisation,"CPU. Fitting/validation/inference draws 4/8/128, seeds 2026/777/2026. AdamW, learning rate 0.001, batch size 32, gradient norm clipped at 1, maximum 80 epochs and patience 20. Select by joint validation loss."
+Peak calibration,"Mean coarse-peak height of fitting |x-y|; minimum separation max(2, round(0.45 T fs)) samples and prominence max(0.15 sd(|x-y|), 1e-8). Fitting maximum fallback with scale floored at 1e-8."
+Peak detector and warning,"Shared fitting scale. Height at least 0.40, prominence at least 0.08, separation at least 51 samples at 100 Hz. Prefix-based peak age. About two cycles of recent peak context. New timeout within 2 s; 2 consecutive risks strictly above 0.80."
+Scoring and bootstrap,"Ten equal-width reliability bins, including p=1 in the last bin. Stage contrasts use 10,000 participant bootstrap draws. Other intervals use 5,000 draws, shared between paired methods."

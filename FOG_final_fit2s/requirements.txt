@@ -1,0 +1,10 @@
+# Runtime checked on the SSH host with 64-bit Linux, Python 3.9.25 and g++.
+# The tested torch installation is 2.6.0+cu124; these experiments run on CPU.
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.3.3
+torch==2.6.0
+numba==0.60.0
+llvmlite==0.43.0
+matplotlib==3.7.3
+scikit-learn==1.4.2

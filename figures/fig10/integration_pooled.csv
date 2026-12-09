@@ -1,0 +1,2 @@
+origins,paths,changed,sum_abs_risk_diff,peak_pairs,sum_abs_first_peak_diff_s,full_only_peak,refined_only_peak,risk_mae,event_flip_fraction,first_peak_mae_s,event_flip_pct,mean_abs_first_peak_shift_ms
+7981.0,1021568.0,1531.0,10.0703125,948875.0,3727.42,479.0,433.0,0.0012617858037839,0.0014986765442926,0.003928251877223,0.14986765442926,3.928251877223

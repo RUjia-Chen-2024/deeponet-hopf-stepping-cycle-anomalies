@@ -1,0 +1,40 @@
+{
+  "paths": 1021568,
+  "both_event": 288377,
+  "stochastic_only": 25652,
+  "deterministic_only": 24688,
+  "neither_event": 682851,
+  "first_peak_both": 937877,
+  "first_peak_det_only": 11119,
+  "first_peak_sto_only": 11477,
+  "any_event": 338717,
+  "flips": 50340,
+  "flips_given_all": 0.0492771895752412,
+  "flips_given_any": 0.14861964412769363,
+  "first_peak_neither": 61095,
+  "first_peak_later": 262890,
+  "first_peak_earlier": 267198,
+  "first_peak_same_time": 407789,
+  "mean_first_peak_delta_s": -0.00043155978875693236,
+  "first_peak_delta_quartiles_s": [
+    -0.02,
+    0.0,
+    0.02
+  ],
+  "first_deadline_straddles_given_flip": 0.7331545490663488,
+  "categories": {
+    "same_outcome": 971228,
+    "initial_gap_later_arrival": 36907,
+    "initial_gap_missing_within_rollout": 3664,
+    "renewed_gap_lengthening": 6077,
+    "renewed_gap_missing_within_rollout": 1745,
+    "deadline_shift_across_window": 1933,
+    "ordinal_gap_not_aligned": 14,
+    "other": 0
+  },
+  "participant_weighted_risk_difference": -0.00035144111664801224,
+  "risk_difference_ci95": [
+    -0.008069234746919717,
+    0.005522288437579512
+  ]
+}
